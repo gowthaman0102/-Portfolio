@@ -292,4 +292,26 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 
 
+/* ============================================================
+   RESUME DOWNLOAD HANDLER — Feedback toast & fallback
+   ============================================================ */
+(function initResumeDownload() {
+    const resumeLinks = document.querySelectorAll('a[download][href*="Resume"]');
+    const toast = $('#toast');
+    const toastMsg = $('#toastMsg');
+
+    resumeLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            if (toast && toastMsg) {
+                toastMsg.textContent = 'Starting resume download... 📄';
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }
+        });
+    });
+})();
+
 // Updated: preparing new project feature
+

@@ -2250,3 +2250,32 @@ footer {
 
 
 /* Updated: refining project card styles */
+
+/* ============================================================
+   RESUME BUTTON STYLES — Navbar & Mobile Menu
+   ============================================================ */
+.nav-resume-btn {
+    background: var(--grad-primary) !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    padding: 0.45rem 1rem !important;
+    border-radius: var(--radius-full) !important;
+    box-shadow: 0 3px 12px rgba(180, 83, 9, 0.25);
+    margin-left: 0.5rem;
+    transition: var(--transition);
+}
+
+.nav-resume-btn:hover {
+    box-shadow: 0 6px 18px rgba(180, 83, 9, 0.4) !important;
+    transform: translateY(-1px);
+}
+
+.mob-resume-btn {
+    background: var(--grad-primary);
+    color: #fff !important;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    text-align: center;
+    border-radius: var(--radius-full);
+}
+
