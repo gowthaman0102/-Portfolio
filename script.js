@@ -291,3 +291,5 @@ window.addEventListener('DOMContentLoaded', () => {
     document.dispatchEvent(new Event('scroll'));
 });
 
+
+// Updated: preparing new project feature
